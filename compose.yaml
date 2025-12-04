@@ -1,0 +1,7 @@
+services:
+  curriculo_web:
+    build: .
+    container_name: curriculo_web
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
